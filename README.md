@@ -6,6 +6,7 @@ London, UK · [LinkedIn](https://www.linkedin.com/in/rthickling) · [GitHub](htt
 
 I combine hands-on C++ and Python engineering with product direction and delivery leadership. My experience spans investment banking, exchange infrastructure and algorithmic trading, connecting the needs of traders, quants and business teams with the systems that support them.
 
+
 ## What I bring
 
 - **Trading and risk technology:** derivatives pricing, risk analytics, exchange connectivity, order entry and distributed systems.
@@ -54,6 +55,9 @@ I organise [Algorithmic Trading, London](https://www.meetup.com/algorithmic-trad
 ## Selected projects
 
 These public demonstrations explore the engineering behind trading and financial products.
+- **[Welcome to the Machine](https://github.com/rthickling/welcome-to-the-machine)** — An AI coding agent building a cross-platform notes app by writing the machine code directly.
+  Can an AI coding agent build a working application by writing the machine code directly? I’m testing that idea with a [cross-platform notes app](https://github.com/rthickling/welcome-to-the-machine/blob/main/products/notes/README.md). The agent must choose the instruction bytes itself, without a compiler or assembler. The same rule applies to the tests.
+  Each implementation has to meet the same behavioural specification. To see how I check the results, start with the [rules](https://github.com/rthickling/welcome-to-the-machine/blob/main/docs/rules.md), the [Linux walkthrough](https://github.com/rthickling/welcome-to-the-machine/blob/main/products/notes/targets/linux/x86_64/gtk/notes-gtk-x86_64.md) and the [test strategy](https://github.com/rthickling/welcome-to-the-machine/blob/main/products/notes/docs-and-tests.md).
 
 - **[Exotica](https://github.com/rthickling/exotica)** — A structured-products sales and lifecycle demonstrator: Angular, Java/Spring, PostgreSQL and Python/QuantLib. Model valuation and service integration, with simulated commercial activity and settlement.
 - **[Merton Market Maker](https://github.com/rthickling/merton-market-maker)** — Online jump-diffusion calibration in C++, with reflection-generated Python bindings and illustrative paper quoting. An engineering demonstration, presented at PyData London.
@@ -69,7 +73,6 @@ These public demonstrations explore the engineering behind trading and financial
 - **[vault-face](https://github.com/rthickling/vault-face)** — Experimental DeFiChain vault signals for ProfitView and WOO X.
 - **[news-droid](https://github.com/rthickling/news-droid)** — Experimental cryptocurrency news-sentiment analysis and trading bot for ProfitView.
 - **[bf-sqlite](https://github.com/rthickling/bf-sqlite)** — Experimental SQLite file-format reads and controlled writes using Brainfuck.
-- **[welcome-to-the-machine](https://github.com/rthickling/welcome-to-the-machine)** — Machine-code experiments with executable binaries, byte-level explanations and verifiers.
 
 </details>
 
